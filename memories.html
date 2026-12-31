@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#080d24">
+  <title>Memories — My Kuchupuchu ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="memories">
+  <canvas class="sky-canvas" data-stars aria-hidden="true"></canvas>
+  <header class="nav-wrap"><nav class="glass-nav" aria-label="Main navigation">
+    <a class="nav-brand" href="index.html" aria-label="My Kuchupuchu home">My Kuchupuchu <span class="brand-heart">♡</span><span class="brand-sunflower" aria-hidden="true"></span></a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <div class="nav-links"><a href="index.html" data-nav="home">Home</a><a href="memories.html" data-nav="memories" class="active">Memories</a><a href="messages.html" data-nav="messages">Messages</a><a href="letter.html" data-nav="letter">Letter</a><a href="finale.html" data-nav="finale">2027</a></div>
+  </nav></header>
+  <main class="page-shell memories-page">
+    <section class="section-heading scroll-reveal"><p class="eyebrow">THE SCRAPBOOK OF US</p><h1>Our Little <em>Universe</em></h1><p class="intro-copy">Some moments turn into memories, some people become a part of our favourite ones, and then there's you — the weirdest and the sweetest of them all.</p><p class="memory-thought scroll-reveal">In the diary of my life, you are there on my <em>favourite chapters.</em></p></section>
+    <section class="photo-gallery" aria-label="Friendship photographs">
+      <span class="sunflower gallery-sunflower gallery-sunflower-one" aria-hidden="true"></span>
+      <span class="sunflower gallery-sunflower gallery-sunflower-two" aria-hidden="true"></span>
+      <span class="plushie plush-teddy gallery-plushie" aria-hidden="true"><i></i><b>♡</b></span>
+      <span class="floral-scribble" aria-hidden="true">❀ · ❀</span>
+      <figure class="polaroid scroll-reveal" style="--tilt:-2deg"><button class="photo-frame" type="button" style="--photo-ratio:1367 / 768" data-full="assets/rasmalai-memory-01.jpeg" data-caption="A little moment I'd keep forever" aria-label="Enlarge the first friendship photograph"><img src="assets/rasmalai-memory-01.jpeg" alt="Personal friendship photograph one" data-fallback></button><figcaption>A little moment I'd keep forever</figcaption></figure>
+      <figure class="polaroid scroll-reveal" style="--tilt:2deg"><button class="photo-frame" type="button" style="--photo-ratio:1032 / 465" data-full="assets/rasmalai-memory-02.jpeg" data-caption="A smile that feels like home" aria-label="Enlarge the second friendship photograph"><img src="assets/rasmalai-memory-02.jpeg" alt="Personal friendship photograph two" data-fallback></button><figcaption>A smile that feels like home</figcaption></figure>
+      <figure class="polaroid scroll-reveal" style="--tilt:-1deg"><button class="photo-frame" type="button" style="--photo-ratio:768 / 1022" data-full="assets/rasmalai-memory-03.jpeg" data-caption="Side by side, Rasmalai" aria-label="Enlarge the third friendship photograph"><img src="assets/rasmalai-memory-03.jpeg" alt="Personal friendship photograph three" data-fallback></button><figcaption>Side by side, Rasmalai</figcaption></figure>
+      <figure class="polaroid scroll-reveal" style="--tilt:2.5deg"><button class="photo-frame" type="button" style="--photo-ratio:768 / 1024" data-full="assets/rasmalai-memory-04.jpeg" data-caption="One more memory with my favourite human" aria-label="Enlarge the fourth friendship photograph"><img src="assets/rasmalai-memory-04.jpeg" alt="Personal friendship photograph four" data-fallback></button><figcaption>One more memory with my favourite human</figcaption></figure>
+    </section>
+    <section class="timeline-section" aria-labelledby="timeline-heading">
+      <div class="section-heading compact scroll-reveal"><p class="eyebrow">PAGES FROM OUR STORY</p><h2 id="timeline-heading">Favourite <em>chapters</em></h2></div>
+      <div class="timeline">
+        <article class="timeline-item scroll-reveal"><span>01</span><div><h3>Our funniest moments</h3><p>The laughs that arrived from nowhere and stayed in the best way.</p></div></article>
+        <article class="timeline-item scroll-reveal"><span>02</span><div><h3>Conversations at the right time</h3><p>Every honest, silly and comforting conversation that made us closer.</p></div></article>
+        <article class="timeline-item scroll-reveal"><span>03</span><div><h3>The memories we haven't made yet</h3><p>All the adventures, stories and beautiful little days waiting for 2027.</p></div></article>
+      </div>
+    </section>
+    <div class="page-footer-action scroll-reveal"><a class="gold-button" href="messages.html"><span>Read what I feel</span><i>✦</i></a></div>
+  </main>
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged photograph" hidden><button class="lightbox-close" type="button" aria-label="Close photograph">×</button><figure><img src="" alt=""><figcaption></figcaption></figure></div>
+  <div class="music-player" role="region" aria-label="A little musical surprise"><span class="vinyl-disc" aria-hidden="true"><i></i></span><button class="music-label-toggle" type="button" aria-expanded="false" aria-controls="music-options">A Little Melody ♡</button><button class="music-toggle" type="button" aria-label="Unwrap This Melody ♡" title="Unwrap This Melody ♡"><span class="music-toggle-icon" aria-hidden="true"><i></i><i></i></span></button><span class="music-status sr-only" aria-live="polite">There's something waiting for your ears...</span><div class="music-options" id="music-options" hidden><label for="music-volume-control">Volume</label><input id="music-volume-control" class="volume-control" type="range" min="0" max="1" step="0.05" value="0.35" aria-label="Music volume"></div></div>
+  <audio id="background-music" data-source="assets/music.mp3" preload="none" loop></audio>
+  <div class="page-transition" aria-hidden="true"></div><script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d24">
+  <title>My Kuchupuchu ♡ — New Year 2027 for Rasmalai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <canvas class="sky-canvas" data-stars aria-hidden="true"></canvas>
+  <div class="ambient-orb orb-one"></div>
+  <div class="ambient-orb orb-two"></div>
+
+  <header class="nav-wrap">
+    <nav class="glass-nav" aria-label="Main navigation">
+      <a class="nav-brand" href="index.html" aria-label="My Kuchupuchu home">My Kuchupuchu <span class="brand-heart">♡</span><span class="brand-sunflower" aria-hidden="true"></span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html" data-nav="home" class="active">Home</a>
+        <a href="memories.html" data-nav="memories">Memories</a>
+        <a href="messages.html" data-nav="messages">Messages</a>
+        <a href="letter.html" data-nav="letter">Letter</a>
+        <a href="finale.html" data-nav="finale">2027</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="welcome-page page-shell">
+    <section class="hero-content" aria-labelledby="welcome-title">
+      <div class="moon" aria-hidden="true">
+        <span class="moon-glow"></span>
+        <span class="moon-cutout"></span>
+      </div>
+      <p class="eyebrow reveal">A LITTLE UNIVERSE, JUST FOR YOU</p>
+      <h1 id="welcome-title" class="hero-title reveal">
+        <span>Happy New Year</span>
+        <strong>2027</strong>
+      </h1>
+      <p class="hero-subtitle reveal">For my favourite human, my very own <em>Rasmalai.</em></p>
+      <a class="gold-button reveal" href="memories.html">
+        <span>ENTER OUR LITTLE UNIVERSE</span>
+        <i aria-hidden="true">✦</i>
+      </a>
+    </section>
+    <div class="floating-decorations home-decorations" aria-hidden="true">
+      <span class="plushie plush-teddy home-plushie"><i></i><b>♡</b></span>
+      <span class="sunflower home-sunflower home-sunflower-one"></span>
+      <span class="sunflower home-sunflower home-sunflower-two"></span>
+      <span class="floating-heart home-heart home-heart-one">♡</span>
+      <span class="floating-heart home-heart home-heart-two">♡</span>
+      <span class="daisy home-daisy"></span>
+      <span class="drifting-petal home-petal home-petal-one"></span>
+      <span class="drifting-petal home-petal home-petal-two"></span>
+    </div>
+  </main>
+
+  <div class="music-player" role="region" aria-label="A little musical surprise">
+    <span class="vinyl-disc" aria-hidden="true"><i></i></span>
+    <button class="music-label-toggle" type="button" aria-expanded="false" aria-controls="music-options">A Little Melody ♡</button>
+    <button class="music-toggle" type="button" aria-label="Unwrap This Melody ♡" title="Unwrap This Melody ♡">
+      <span class="music-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <span class="music-status sr-only" aria-live="polite">There's something waiting for your ears...</span>
+    <div class="music-options" id="music-options" hidden>
+      <label for="music-volume-control">Volume</label>
+      <input id="music-volume-control" class="volume-control" type="range" min="0" max="1" step="0.05" value="0.35" aria-label="Music volume">
+    </div>
+  </div>
+  <audio id="background-music" data-source="assets/music.mp3" preload="none" loop></audio>
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
